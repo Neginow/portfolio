@@ -1,0 +1,208 @@
+{
+  "about": "Je développe des systèmes de Vision par Ordinateur et d'IA avec la conviction que ce sont parmi les outils les plus transformateurs que nous ayons. Actuellement en double diplôme à l'UQAC au Québec, je me concentre sur la manière dont les pipelines de deep learning résolvent des problèmes concrets—de la géolocalisation de drones sans GPS aux systèmes interactifs temps réel. Mon parcours combine projets d'ingénierie pratiques et recherche académique, et je recherche un stage de fin d'études de 6 mois en Vision par Ordinateur/IA à partir de juillet 2026.",
+  
+  "teams": [
+    {
+      "name": "Télécom Saint-Étienne",
+      "url": "https://www.telecom-st-etienne.fr"
+    },
+    {
+      "name": "UQAC",
+      "url": "https://www.uqac.ca"
+    },
+    {
+      "name": "Bureau des Sports",
+      "url": "#"
+    },
+    {
+      "name": "Air France",
+      "url": "https://www.airfrance.com"
+    }
+  ],
+
+  "links": [
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/vinith-naresh"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/neginow"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:vinith627@gmail.com"
+    },
+    {
+      "name": "CV",
+      "url": "#"
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "Université du Québec à Chicoutimi (UQAC)",
+      "degree": "Programme de Double Diplôme",
+      "location": "Chicoutimi, Canada",
+      "period": "Août 2025 - Juin 2026",
+      "description": "Programme professionnel en conception et évaluation avancée de l'IA, mettant l'accent sur la recherche, la résolution de problèmes, le travail d'équipe et des cours fondamentaux en ML, DL et CV, se terminant par un stage ou un projet de recherche."
+    },
+    {
+      "institution": "Télécom Saint-Étienne",
+      "degree": "Diplôme d'Ingénieur en Informatique",
+      "location": "France",
+      "period": "2023 - 2026",
+      "description": "Spécialisation en Vision et Intelligence Artificielle."
+    },
+    {
+      "institution": "IAE Saint-Étienne",
+      "degree": "DU Innov'It",
+      "location": "France",
+      "period": "2025",
+      "description": "Diplôme universitaire sélectif axé sur l'entrepreneuriat innovant dans le secteur IT."
+    },
+    {
+      "institution": "Lycée Jean Baptiste-Say",
+      "degree": "CPGE PCSI/PSI",
+      "location": "Paris, France",
+      "period": "2021 - 2023",
+      "description": "Classes préparatoires aux concours des grandes écoles d'ingénieurs françaises."
+    },
+    {
+      "institution": "Lycée Saint-Thomas d'Aquin",
+      "degree": "Baccalauréat (Filière Scientifique)",
+      "location": "Paris, France",
+      "period": "2020",
+      "description": "Obtenu avec Mention Très Bien."
+    }
+  ],
+  
+  "experiences": [
+    {
+      "role": "Trésorier",
+      "company": "Bureau des Sports",
+      "location": "Saint-Étienne, France",
+      "period": "Juin 2024 - Juin 2025",
+      "description": "Coordination du financement et de la logistique pour plusieurs événements étudiants, incluant tournois sportifs et voyage au ski (WESK).",
+      "highlights": [
+        "Supervision de la planification budgétaire, suivi des dépenses et processus de remboursement",
+        "Gestion du financement de multiples événements sportifs et activités étudiantes"
+      ]
+    },
+    {
+      "role": "Stagiaire Assistant Finance",
+      "company": "The Parker Hotel",
+      "location": "Vancouver, Canada",
+      "period": "Mai 2024 - Juillet 2024",
+      "description": "Stage opérationnel sous la supervision du Directeur Financier de The Parker Hotel.",
+      "highlights": [
+        "Création d'outils automatisés en VBA Excel pour traiter et analyser les données opérationnelles de l'hôtel",
+        "Gestion des avantages sociaux des employés via l'administration des programmes de couverture santé étendue"
+      ]
+    },
+    {
+      "role": "Stagiaire Développeur",
+      "company": "Air France",
+      "location": "Tremblay-En-France, France",
+      "period": "Juillet 2018 - Août 2018",
+      "description": "Travail sur le projet eRHmob visant à rendre l'intranet Air France accessible via une application mobile pour les employés.",
+      "highlights": [
+        "Expérience pratique de la méthodologie de gestion de projet Agile dans un environnement IT d'entreprise"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Système de Géolocalisation de Drone",
+      "category": "VISION PAR ORDINATEUR",
+      "thumbnail": "assets/images/project-drone-geolocation.jpg",
+      "url": "projects/drone-geolocation.html",
+      "description": "Pipeline de localisation visuelle sans GPS utilisant le deep learning pour la navigation autonome de drones.",
+      "role": "Ingénieur Vision par Ordinateur",
+      "team": ["Projet confidentiel sous NDA"],
+      "duration": "2025",
+      "tools": ["Python", "PyTorch", "OpenCV", "SuperPoint", "SuperGlue"],
+      "results": [
+        "Précision de 15-30m en conditions optimales",
+        "Précision de 160m maintenue à angles extrêmes",
+        "Appariement visuel basé sur Siamese ResNet",
+        "Extraction et appariement de caractéristiques en temps réel"
+      ]
+    },
+    {
+      "title": "Jeu de Curling Interactif",
+      "category": "TRAITEMENT D'IMAGE",
+      "thumbnail": "assets/images/project-curling-game.jpg",
+      "url": "projects/curling-game.html",
+      "description": "Application interactive temps réel utilisant webcam et détection de token physique pour un jeu de curling numérique.",
+      "role": "Développeur Principal",
+      "team": ["Projet solo"],
+      "duration": "2025",
+      "tools": ["OpenCV", "Python", "Traitement Temps Réel"],
+      "results": [
+        "Suivi de mouvement temps réel (latence <30ms)",
+        "Détection précise de la position du token",
+        "Expérience de jeu fluide",
+        "Développé avec méthodologie Agile"
+      ]
+    },
+    {
+      "title": "Jeu d'Action Style Doom",
+      "category": "DÉVELOPPEMENT DE JEUX",
+      "thumbnail": "assets/images/project-doom-game.jpg",
+      "url": "projects/doom-game.html",
+      "description": "Logique de gameplay centrale et systèmes de génération procédurale pour un jeu d'action style Doom avec création dynamique de cartes.",
+      "role": "Programmeur Gameplay",
+      "team": ["Équipe de développement"],
+      "duration": "2024-2025",
+      "tools": ["C++", "OpenGL", "Moteur de Jeu"],
+      "results": [
+        "Système de génération procédurale de cartes",
+        "Mécaniques d'interaction temps réel",
+        "Comportement IA des ennemis dynamique",
+        "Pipeline de rendu optimisé"
+      ]
+    },
+    {
+      "title": "Projet eRHmob Air France",
+      "category": "DÉVELOPPEMENT MOBILE",
+      "thumbnail": "assets/images/project-airfrance.jpg",
+      "url": "projects/airfrance-erhmob.html",
+      "description": "Application mobile pour rendre l'intranet Air France accessible aux employés, développée avec méthodologie Agile.",
+      "role": "Stagiaire Développeur",
+      "team": ["Équipe IT Air France"],
+      "duration": "Juillet-Août 2018",
+      "tools": ["Développement Mobile", "Agile", "IT d'Entreprise"],
+      "results": [
+        "Amélioration de l'accès employés à l'intranet",
+        "Expérience pratique Agile",
+        "Exposition environnement IT d'entreprise",
+        "Implémentation design mobile-first"
+      ]
+    },
+    {
+      "title": "Automatisation Données Hôtel",
+      "category": "AUTOMATISATION DE DONNÉES",
+      "thumbnail": "assets/images/project-hotel-automation.jpg",
+      "url": "projects/hotel-automation.html",
+      "description": "Outils automatisés pour traiter et analyser les données opérationnelles d'hôtel en VBA et Excel.",
+      "role": "Stagiaire Assistant Finance",
+      "team": ["Équipe Finance The Parker Hotel"],
+      "duration": "Mai-Juillet 2024",
+      "tools": ["Excel", "VBA", "Analyse de Données"],
+      "results": [
+        "Réduction de 60% de la saisie manuelle de données",
+        "Système automatisé de suivi des dépenses",
+        "Amélioration de la précision de planification budgétaire",
+        "Rationalisation administration des avantages"
+      ]
+    },
+    {
+      "title": "Projet de Recherche",
+      "category": "RECHERCHE VISION PAR ORDINATEUR",
+      "placeholder": "CONTENU EN DÉVELOPPEMENT...",
+      "description": "Projet de recherche avancé en Vision par Ordinateur et IA - détails à venir."
+    }
+  ]
+}

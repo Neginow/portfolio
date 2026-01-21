@@ -1,0 +1,109 @@
+{
+  "lang": "en",
+  "header": {
+    "role": "Computer Vision & AI Engineer",
+    "location": "Chicoutimi, QC"
+  },
+  "labels": {
+    "about": "ABOUT",
+    "teams": "TEAMS",
+    "links": "LINKS",
+    "education": "EDUCATION",
+    "experience": "EXPERIENCE"
+  },
+  "about": "I build Computer Vision and AI systems with the belief these are some of the most transformative tools we have. Currently expanding my expertise through a dual degree at UQAC in Québec, I focus on how deep learning pipelines solve real-world problems—from GPS-free drone geolocation to real-time interactive systems. My background combines hands-on engineering projects with research-oriented coursework, and I'm seeking a 6-month Computer Vision/AI internship starting July 2026.",
+  "teams": [
+    {
+      "name": "Télécom Saint-Étienne",
+      "url": "https://www.telecom-st-etienne.fr"
+    },
+    {
+      "name": "UQAC",
+      "url": "https://www.uqac.ca"
+    },
+    {
+      "name": "Bureau des Sports",
+      "url": "#"
+    },
+    {
+      "name": "Air France",
+      "url": "https://www.airfrance.com"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Université du Québec à Chicoutimi (UQAC)",
+      "degree": "Dual Degree Program",
+      "location": "Chicoutimi, Canada",
+      "period": "Aug 2025 - Jun 2026",
+      "description": "Professional program in advanced AI design and evaluation, emphasizing research, problem-solving, teamwork, and core courses like ML, DL, and CV, ending with an internship or research project."
+    },
+    {
+      "institution": "Télécom Saint-Étienne",
+      "degree": "Engineering Degree in Computer Science",
+      "location": "France",
+      "period": "2023 - 2026",
+      "description": "Specialization in Vision and Artificial Intelligence."
+    },
+    {
+      "institution": "IAE Saint-Étienne",
+      "degree": "DU Innov'It",
+      "location": "France",
+      "period": "2025",
+      "description": "A selective university diploma focused on innovative entrepreneurship in the IT sector."
+    },
+    {
+      "institution": "Lycée Jean Baptiste-Say",
+      "degree": "CPGE PCSI/PSI",
+      "location": "Paris, France",
+      "period": "2021 - 2023",
+      "description": "Preparatory classes for French national engineering schools entrance exams."
+    },
+    {
+      "institution": "Lycée Saint-Thomas d'Aquin",
+      "degree": "Baccalauréat (Scientific Track)",
+      "location": "Paris, France",
+      "period": "2020",
+      "description": "Obtained with Highest Honors."
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Treasurer",
+      "company": "Bureau des Sports",
+      "location": "Saint-Étienne, France",
+      "period": "June 2024 - June 2025",
+      "description": "Coordinated funding and logistics for several student-led events, including sports tournaments and a ski trip (WESK).",
+      "highlights": [
+        "Oversaw budget planning, expense tracking, and reimbursement processes",
+        "Managed funding for multiple sports events and student activities"
+      ]
+    },
+    {
+      "role": "Finance Assistant Intern",
+      "company": "The Parker Hotel",
+      "location": "Vancouver, Canada",
+      "period": "May 2024 - July 2024",
+      "description": "Operational internship under the supervision of the Chief Financial Officer at The Parker Hotel.",
+      "highlights": [
+        "Built automated tools using VBA in Excel to process and analyze hotel operational data",
+        "Managed employee benefits by administering extended healthcare coverage programs"
+      ]
+    },
+    {
+      "role": "Intern Developer",
+      "company": "Air France",
+      "location": "Tremblay-En-France, France",
+      "period": "July 2018 - Aug 2018",
+      "description": "Worked on the eRHmob project, aiming to make the Air France intranet accessible via a mobile application for employees.",
+      "highlights": [
+        "Gained hands-on experience with the Agile project management methodology in a corporate IT environment"
+      ]
+    }
+  ],
+  "footer": {
+    "version": "v1.0.0",
+    "lastUpdated": "Last updated",
+    "contact": "Let's build something together."
+  }
+}

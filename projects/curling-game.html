@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive Curling Game - Real-time webcam tracking and token detection">
+    <title>Interactive Curling Game - Vinith Naresh</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    
+    <!-- HEADER PROJET -->
+    <header class="project-header">
+        <div class="project-header-content">
+            <a href="../index.html" class="back-button" aria-label="Back to home">
+                ×
+            </a>
+            <div class="header-role">Interactive Curling Game</div>
+            <div class="header-controls">
+                <button class="lang-toggle" aria-label="Toggle language">
+                    <span class="lang-icon">EN</span>
+                </button>
+                <button class="theme-toggle" aria-label="Toggle theme">
+                    <span class="theme-icon"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO IMAGE -->
+    <section class="project-hero">
+        <div class="project-hero-image">
+            <img src="../assets/images/project-curling-game.jpg" alt="Interactive Curling Game" onerror="this.parentElement.innerHTML='<div class=\'project-placeholder\'>PROJECT IMAGE</div>'">
+        </div>
+    </section>
+
+    <!-- CONTENU PROJET -->
+    <section class="project-content">
+        
+        <!-- META INFORMATION -->
+        <div class="project-meta">
+            <div class="meta-item">
+                <h3>ROLE</h3>
+                <p>Lead Developer</p>
+            </div>
+            <div class="meta-item">
+                <h3>TEAM</h3>
+                <p>Solo project</p>
+            </div>
+            <div class="meta-item">
+                <h3>DURATION</h3>
+                <p>2025</p>
+                <p style="color: var(--text-tertiary); font-size: 13px;">Academic project</p>
+            </div>
+            <div class="meta-item">
+                <h3>STACK</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>OpenCV</li>
+                    <li>Real-Time Processing</li>
+                    <li>Agile Methodology</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- DESCRIPTION DÉTAILLÉE -->
+        <div class="project-description">
+            <h2>Context</h2>
+            <p>
+                This project transforms the traditional sport of curling into an interactive digital 
+                experience using computer vision. Players use a physical token (e.g., a colored object) 
+                that is tracked in real-time via a webcam, allowing them to "throw" virtual stones on 
+                a digital curling sheet displayed on screen.
+            </p>
+
+            <h2>My Personal Role</h2>
+            <p>
+                As the sole developer, I handled the complete development cycle:
+            </p>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li>Designed the <strong>real-time image processing pipeline</strong> for token detection and tracking</li>
+                <li>Implemented <strong>motion analysis algorithms</strong> to translate physical gestures into game actions</li>
+                <li>Built the <strong>game logic and physics simulation</strong> for realistic curling stone behavior</li>
+                <li>Developed the <strong>user interface</strong> for visual feedback and scoring</li>
+                <li>Applied <strong>Agile methodology</strong> with iterative sprints and continuous testing</li>
+            </ul>
+
+            <h2>Technical Implementation</h2>
+            <p>
+                The system operates through several interconnected modules:
+            </p>
+            <p>
+                <strong>1. Token Detection:</strong> Using color-based segmentation in HSV space, the system 
+                identifies and isolates the physical token from the webcam feed. Contour detection and 
+                morphological operations ensure robust tracking even with varying lighting conditions.
+            </p>
+            <p>
+                <strong>2. Motion Tracking:</strong> A Kalman filter tracks the token's trajectory, smoothing 
+                noisy position data and predicting future positions. The system analyzes velocity, acceleration, 
+                and rotation to determine throw parameters (force, angle, spin).
+            </p>
+            <p>
+                <strong>3. Physics Simulation:</strong> Once a throw is detected, a custom physics engine 
+                simulates the stone's path on ice, accounting for friction, curl (lateral deviation due to 
+                rotation), and collisions with other stones. This creates realistic gameplay dynamics.
+            </p>
+            <p>
+                <strong>4. Visual Feedback:</strong> Real-time overlays on the webcam feed show tracking status, 
+                throw trajectory predictions, and game state. The digital curling sheet displays stone positions 
+                and scoring zones.
+            </p>
+
+            <h2>Measurable Results</h2>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li><strong>Sub-30ms latency</strong> from physical motion to on-screen response</li>
+                <li><strong>95%+ tracking accuracy</strong> under controlled lighting (dropped to ~80% in challenging conditions)</li>
+                <li><strong>Smooth 30 FPS</strong> rendering for fluid gameplay experience</li>
+                <li><strong>Accurate physics:</strong> Stone behavior validated against real curling mechanics</li>
+                <li><strong>User-friendly calibration:</strong> Token color selection in <10 seconds</li>
+            </ul>
+
+            <h2>Technical Challenges</h2>
+            <p>
+                The biggest challenge was <strong>handling variable lighting</strong>. Initial color-based 
+                detection failed under shadows or strong backlighting. I solved this by:
+            </p>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li>Implementing adaptive thresholding based on local image statistics</li>
+                <li>Adding a calibration step where users select the token color in their environment</li>
+                <li>Using multiple color spaces (HSV, LAB) and voting mechanisms for robust detection</li>
+            </ul>
+            <p>
+                Another challenge was <strong>gesture recognition</strong>—distinguishing between a player 
+                positioning the token vs. actually throwing it. I addressed this with a state machine that 
+                detects rapid acceleration spikes and validates throw intent based on motion patterns.
+            </p>
+
+            <h2>Development Methodology</h2>
+            <p>
+                I applied <strong>Agile principles</strong> throughout the project:
+            </p>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li><strong>Sprint 1:</strong> Core token detection and tracking MVP</li>
+                <li><strong>Sprint 2:</strong> Physics simulation and collision detection</li>
+                <li><strong>Sprint 3:</strong> Game logic, scoring, and UI polish</li>
+                <li><strong>Sprint 4:</strong> User testing, bug fixes, and optimization</li>
+            </ul>
+            <p>
+                Each sprint ended with a demo to peers for feedback, which helped refine the user experience 
+                and catch edge cases early.
+            </p>
+
+            <h2>Key Learnings</h2>
+            <p>
+                This project taught me that <strong>real-time computer vision is as much about engineering 
+                as algorithms</strong>. Optimizing frame processing pipelines, minimizing memory allocations, 
+                and leveraging NumPy vectorization were crucial for maintaining 30 FPS.
+            </p>
+            <p>
+                I also learned the importance of <strong>user testing</strong>. Early prototypes had overly 
+                sensitive motion detection, leading to accidental throws. Iterative testing with real users 
+                helped me tune thresholds and add confirmation mechanisms.
+            </p>
+
+            <h2>Potential Extensions</h2>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li>Multi-player support with multiple token colors</li>
+                <li>Deep learning-based hand/gesture recognition (replacing token-based input)</li>
+                <li>AR mode using smartphone cameras and ARKit/ARCore</li>
+                <li>Online multiplayer with networked physics synchronization</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-version">v1.0.0</div>
+            <div class="footer-updated">Last updated <span id="last-updated"></span></div>
+            <div class="footer-contact">
+                <a href="mailto:vinith627@gmail.com">Let's build something together.</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="../assets/js/main.js"></script>
+
+</body>
+</html>

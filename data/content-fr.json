@@ -1,0 +1,109 @@
+{
+  "lang": "fr",
+  "header": {
+    "role": "Ingénieur Vision & IA",
+    "location": "Chicoutimi, QC"
+  },
+  "labels": {
+    "about": "À PROPOS",
+    "teams": "ÉQUIPES",
+    "links": "LIENS",
+    "education": "FORMATION",
+    "experience": "EXPÉRIENCE"
+  },
+  "about": "Je conçois des systèmes de Vision par Ordinateur et d'IA avec la conviction que ce sont parmi les outils les plus transformateurs que nous ayons. Actuellement en double diplôme à l'UQAC au Québec, je me concentre sur la résolution de problèmes réels avec des pipelines de deep learning—de la géolocalisation de drones sans GPS aux systèmes interactifs en temps réel. Mon parcours combine projets d'ingénierie pratiques et formation académique orientée recherche. Je recherche un stage de 6 mois en Vision par Ordinateur/IA à partir de juillet 2026.",
+  "teams": [
+    {
+      "name": "Télécom Saint-Étienne",
+      "url": "https://www.telecom-st-etienne.fr"
+    },
+    {
+      "name": "UQAC",
+      "url": "https://www.uqac.ca"
+    },
+    {
+      "name": "Bureau des Sports",
+      "url": "#"
+    },
+    {
+      "name": "Air France",
+      "url": "https://www.airfrance.com"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Université du Québec à Chicoutimi (UQAC)",
+      "degree": "Programme de Double Diplôme",
+      "location": "Chicoutimi, Canada",
+      "period": "Août 2025 - Juin 2026",
+      "description": "Programme professionnel en conception et évaluation avancée d'IA, mettant l'accent sur la recherche, la résolution de problèmes, le travail d'équipe, et des cours fondamentaux comme ML, DL et CV, se terminant par un stage ou un projet de recherche."
+    },
+    {
+      "institution": "Télécom Saint-Étienne",
+      "degree": "Diplôme d'Ingénieur en Informatique",
+      "location": "France",
+      "period": "2023 - 2026",
+      "description": "Spécialisation en Vision et Intelligence Artificielle."
+    },
+    {
+      "institution": "IAE Saint-Étienne",
+      "degree": "DU Innov'It",
+      "location": "France",
+      "period": "2025",
+      "description": "Diplôme universitaire sélectif axé sur l'entrepreneuriat innovant dans le secteur IT."
+    },
+    {
+      "institution": "Lycée Jean Baptiste-Say",
+      "degree": "CPGE PCSI/PSI",
+      "location": "Paris, France",
+      "period": "2021 - 2023",
+      "description": "Classes préparatoires aux concours des grandes écoles d'ingénieurs françaises."
+    },
+    {
+      "institution": "Lycée Saint-Thomas d'Aquin",
+      "degree": "Baccalauréat (Filière Scientifique)",
+      "location": "Paris, France",
+      "period": "2020",
+      "description": "Obtenu avec mention Très Bien."
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Trésorier",
+      "company": "Bureau des Sports",
+      "location": "Saint-Étienne, France",
+      "period": "Juin 2024 - Juin 2025",
+      "description": "Coordination du financement et de la logistique pour plusieurs événements étudiants, incluant des tournois sportifs et un voyage au ski (WESK).",
+      "highlights": [
+        "Supervision de la planification budgétaire, du suivi des dépenses et des processus de remboursement",
+        "Gestion du financement de multiples événements sportifs et activités étudiantes"
+      ]
+    },
+    {
+      "role": "Stagiaire Assistant Finance",
+      "company": "The Parker Hotel",
+      "location": "Vancouver, Canada",
+      "period": "Mai 2024 - Juillet 2024",
+      "description": "Stage opérationnel sous la supervision du Directeur Financier au Parker Hotel.",
+      "highlights": [
+        "Développement d'outils automatisés en VBA Excel pour traiter et analyser les données opérationnelles de l'hôtel",
+        "Gestion des avantages sociaux des employés via l'administration des programmes de couverture santé étendue"
+      ]
+    },
+    {
+      "role": "Stagiaire Développeur",
+      "company": "Air France",
+      "location": "Tremblay-En-France, France",
+      "period": "Juillet 2018 - Août 2018",
+      "description": "Travail sur le projet eRHmob, visant à rendre l'intranet d'Air France accessible via une application mobile pour les employés.",
+      "highlights": [
+        "Expérience pratique de la méthodologie de gestion de projet Agile dans un environnement IT d'entreprise"
+      ]
+    }
+  ],
+  "footer": {
+    "version": "v1.0.0",
+    "lastUpdated": "Dernière mise à jour",
+    "contact": "Construisons quelque chose ensemble."
+  }
+}

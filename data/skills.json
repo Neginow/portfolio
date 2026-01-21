@@ -1,0 +1,41 @@
+{
+  "skills": {
+    "languages": [
+      "C/C++",
+      "Python",
+      "Java",
+      "Matlab",
+      "PHP",
+      "HTML/CSS/JavaScript",
+      "SQL"
+    ],
+    "frameworks": [
+      "PyTorch",
+      "OpenCV",
+      "OpenGL",
+      "Scikit-learn",
+      "Keras",
+      "Vue.js",
+      "QT Creator"
+    ],
+    "tools": [
+      "Git",
+      "Jira",
+      "MATLAB",
+      "Excel/VBA"
+    ],
+    "domains": [
+      "Computer Vision",
+      "Machine Learning",
+      "Deep Learning",
+      "Image Processing",
+      "Real-Time Systems"
+    ],
+    "spoken_languages": [
+      "French (native)",
+      "English (C1 - TOEIC certified)",
+      "Tamil (native)",
+      "Spanish (B1)"
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Multilingual System</title>
+    <style>
+        body {
+            font-family: system-ui;
+            background: #0b0c0f;
+            color: #fff;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .test-box {
+            background: #12141a;
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 20px;
+        }
+        button {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 6px;
+            color: #fff;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-right: 10px;
+        }
+        button:hover {
+            border-color: rgba(255,255,255,0.12);
+            background: #151823;
+        }
+        .status {
+            color: #d7c66a;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        pre {
+            background: #0b0c0f;
+            padding: 15px;
+            border-radius: 4px;
+            overflow-x: auto;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌐 Multilingual System Test</h1>
+    
+    <div class="test-box">
+        <h2>1. Test de chargement des traductions</h2>
+        <button onclick="testLoadEN()">Load English</button>
+        <button onclick="testLoadFR()">Load French</button>
+        <div class="status" id="load-status"></div>
+        <pre id="load-result"></pre>
+    </div>
+
+    <div class="test-box">
+        <h2>2. Test de la fonction t()</h2>
+        <button onclick="testTranslation()">Test Translation</button>
+        <div class="status" id="t-status"></div>
+        <pre id="t-result"></pre>
+    </div>
+
+    <div class="test-box">
+        <h2>3. Test localStorage</h2>
+        <button onclick="testLocalStorage()">Save FR to localStorage</button>
+        <button onclick="clearLocalStorage()">Clear localStorage</button>
+        <div class="status" id="ls-status"></div>
+    </div>
+
+    <div class="test-box">
+        <h2>4. Vérifier les fichiers</h2>
+        <button onclick="checkFiles()">Check Files Exist</button>
+        <div class="status" id="files-status"></div>
+    </div>
+
+    <script>
+        let translations = {};
+        const LANG_KEY = 'portfolio-lang';
+
+        async function testLoadEN() {
+            const status = document.getElementById('load-status');
+            const result = document.getElementById('load-result');
+            
+            try {
+                status.textContent = '⏳ Chargement translations.en.json...';
+                const response = await fetch('data/translations.en.json');
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+                
+                translations = await response.json();
+                status.textContent = '✅ Chargement réussi !';
+                result.textContent = JSON.stringify(translations, null, 2).substring(0, 500) + '...';
+            } catch (error) {
+                status.textContent = '❌ Erreur : ' + error.message;
+                result.textContent = error.stack;
+            }
+        }
+
+        async function testLoadFR() {
+            const status = document.getElementById('load-status');
+            const result = document.getElementById('load-result');
+            
+            try {
+                status.textContent = '⏳ Chargement translations.fr.json...';
+                const response = await fetch('data/translations.fr.json');
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+                
+                translations = await response.json();
+                status.textContent = '✅ Chargement réussi !';
+                result.textContent = JSON.stringify(translations, null, 2).substring(0, 500) + '...';
+            } catch (error) {
+                status.textContent = '❌ Erreur : ' + error.message;
+                result.textContent = error.stack;
+            }
+        }
+
+        function t(key) {
+            const keys = key.split('.');
+            let value = translations;
+            
+            for (const k of keys) {
+                if (value && typeof value === 'object') {
+                    value = value[k];
+                } else {
+                    return key;
+                }
+            }
+            
+            return value || key;
+        }
+
+        async function testTranslation() {
+            const status = document.getElementById('t-status');
+            const result = document.getElementById('t-result');
+            
+            if (!translations || !translations.about) {
+                status.textContent = '❌ Charger d\'abord les traductions !';
+                return;
+            }
+
+            const tests = {
+                'about': t('about'),
+                'teams[0].name': t('teams') ? t('teams')[0]?.name : 'N/A',
+                'education[0].degree': t('education') ? t('education')[0]?.degree : 'N/A',
+                'projects[0].title': t('projects') ? t('projects')[0]?.title : 'N/A'
+            };
+
+            status.textContent = '✅ Test réussi !';
+            result.textContent = JSON.stringify(tests, null, 2);
+        }
+
+        function testLocalStorage() {
+            const status = document.getElementById('ls-status');
+            
+            localStorage.setItem(LANG_KEY, 'fr');
+            const saved = localStorage.getItem(LANG_KEY);
+            
+            status.textContent = `✅ Sauvegardé : "${saved}" dans localStorage`;
+        }
+
+        function clearLocalStorage() {
+            const status = document.getElementById('ls-status');
+            localStorage.removeItem(LANG_KEY);
+            status.textContent = '✅ localStorage nettoyé';
+        }
+
+        async function checkFiles() {
+            const status = document.getElementById('files-status');
+            const files = [
+                'data/translations.en.json',
+                'data/translations.fr.json',
+                'assets/js/main.js',
+                'index.html'
+            ];
+
+            let results = '📁 Vérification des fichiers:\n\n';
+
+            for (const file of files) {
+                try {
+                    const response = await fetch(file, { method: 'HEAD' });
+                    results += `${response.ok ? '✅' : '❌'} ${file}\n`;
+                } catch (error) {
+                    results += `❌ ${file} (${error.message})\n`;
+                }
+            }
+
+            status.innerHTML = `<pre>${results}</pre>`;
+        }
+    </script>
+</body>
+</html>

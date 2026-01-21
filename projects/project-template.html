@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Détails du projet - Portfolio">
+    <title>Projet - Portfolio</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    
+    <!-- HEADER PROJET -->
+    <header class="project-header">
+        <div class="project-header-content">
+            <button class="back-button" onclick="history.back()" aria-label="Retour">
+                ×
+            </button>
+            <div class="header-role">Nom du Projet</div>
+            <button class="theme-toggle" aria-label="Toggle theme">
+                <span class="theme-icon"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO IMAGE -->
+    <section class="project-hero">
+        <div class="project-hero-image">
+            <img src="../assets/images/project-placeholder.jpg" alt="Projet hero image">
+        </div>
+    </section>
+
+    <!-- CONTENU PROJET -->
+    <section class="project-content">
+        
+        <!-- META INFORMATION -->
+        <div class="project-meta">
+            <div class="meta-item">
+                <h3>RÔLE</h3>
+                <p>Data Scientist</p>
+            </div>
+            <div class="meta-item">
+                <h3>COLLABORATEURS</h3>
+                <ul>
+                    <li>Alice Dupont</li>
+                    <li>Bob Martin</li>
+                </ul>
+            </div>
+            <div class="meta-item">
+                <h3>DURÉE</h3>
+                <p>4 mois</p>
+                <p class="text-tertiary">Jan 2025 - Avr 2025</p>
+            </div>
+            <div class="meta-item">
+                <h3>OUTILS</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>TensorFlow</li>
+                    <li>Docker</li>
+                    <li>AWS</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- LIENS EXTERNES -->
+        <div class="project-links">
+            <a href="https://github.com/votreprofil/projet" class="pill-button" target="_blank" rel="noopener">
+                GitHub
+            </a>
+            <a href="https://demo.exemple.com" class="pill-button" target="_blank" rel="noopener">
+                Demo Live
+            </a>
+        </div>
+
+        <!-- DESCRIPTION DÉTAILLÉE -->
+        <div class="project-description">
+            <h2>Contexte</h2>
+            <p>
+                Ce projet a été réalisé dans le cadre d'un stage chez DataCorp, une startup 
+                spécialisée dans l'analyse prédictive pour l'e-commerce. L'objectif était de 
+                développer un système de recommandation pour améliorer l'expérience utilisateur 
+                et augmenter les conversions.
+            </p>
+
+            <h2>Mon rôle personnel</h2>
+            <p>
+                En tant que Data Scientist, j'ai pris en charge l'ensemble du cycle de développement :
+                exploration des données (5M+ transactions), conception de l'architecture du modèle,
+                entraînement et optimisation, puis déploiement en production. J'ai travaillé en 
+                étroite collaboration avec l'équipe backend pour l'intégration API.
+            </p>
+
+            <h2>Résultats mesurables</h2>
+            <p>
+                Le système a été déployé avec succès et a généré des résultats tangibles :
+            </p>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li><strong>+23%</strong> d'augmentation du taux de clics sur les recommandations</li>
+                <li><strong>-18%</strong> de réduction du temps de latence (de 250ms à 205ms)</li>
+                <li><strong>500K</strong> utilisateurs actifs quotidiens servis</li>
+                <li><strong>92%</strong> de précision sur le top-10 des recommandations</li>
+            </ul>
+
+            <h2>Défis techniques</h2>
+            <p>
+                Le principal défi a été d'optimiser les performances pour gérer le trafic en temps réel.
+                J'ai implémenté un système de cache intelligent avec Redis et utilisé TensorFlow Serving
+                pour le déploiement. La scalabilité horizontale a été assurée via Kubernetes.
+            </p>
+
+            <h2>Apprentissages</h2>
+            <p>
+                Ce projet m'a permis de développer une compréhension approfondie du MLOps et du passage
+                de la recherche à la production. J'ai appris l'importance de la communication avec les
+                équipes non-techniques et la nécessité de mesurer l'impact business des modèles ML.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-version">v1.0.0</div>
+            <div class="footer-updated">Dernière mise à jour <span id="last-updated"></span></div>
+            <div class="footer-contact">
+                <a href="mailto:votre.email@example.com">Construisons quelque chose ensemble.</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="../assets/js/main.js"></script>
+
+</body>
+</html>

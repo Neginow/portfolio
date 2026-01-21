@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Drone Geolocation System - GPS-free visual localization using deep learning">
+    <title>Drone Geolocation System - Vinith Naresh</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    
+    <!-- HEADER PROJET -->
+    <header class="project-header">
+        <div class="project-header-content">
+            <a href="../index.html" class="back-button" aria-label="Back to home">
+                ×
+            </a>
+            <div class="header-role">Drone Geolocation System</div>
+            <div class="header-controls">
+                <button class="lang-toggle" aria-label="Toggle language">
+                    <span class="lang-icon">EN</span>
+                </button>
+                <button class="theme-toggle" aria-label="Toggle theme">
+                    <span class="theme-icon"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO IMAGE -->
+    <section class="project-hero">
+        <div class="project-hero-image">
+            <img src="../assets/images/project-drone-geolocation.jpg" alt="Drone Geolocation System" onerror="this.parentElement.innerHTML='<div class=\'project-placeholder\'>PROJECT IMAGE</div>'">
+        </div>
+    </section>
+
+    <!-- CONTENU PROJET -->
+    <section class="project-content">
+        
+        <!-- META INFORMATION -->
+        <div class="project-meta">
+            <div class="meta-item">
+                <h3>ROLE</h3>
+                <p>Computer Vision Engineer</p>
+            </div>
+            <div class="meta-item">
+                <h3>TEAM</h3>
+                <p>Confidential project under NDA</p>
+            </div>
+            <div class="meta-item">
+                <h3>DURATION</h3>
+                <p>2025</p>
+                <p style="color: var(--text-tertiary); font-size: 13px;">Academic research project</p>
+            </div>
+            <div class="meta-item">
+                <h3>STACK</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>PyTorch</li>
+                    <li>OpenCV</li>
+                    <li>SuperPoint/SuperGlue</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- DESCRIPTION DÉTAILLÉE -->
+        <div class="project-description">
+            <h2>Context</h2>
+            <p>
+                This project addresses a critical challenge in autonomous drone navigation: achieving 
+                accurate geolocation without relying on GPS systems. In scenarios where GPS signals 
+                are unavailable or unreliable (urban canyons, indoor environments, military applications), 
+                visual localization becomes essential.
+            </p>
+
+            <h2>My Personal Role</h2>
+            <p>
+                As the Computer Vision Engineer on this project, I developed the complete visual 
+                localization pipeline from scratch. This involved:
+            </p>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li>Designing and implementing a <strong>Siamese ResNet architecture</strong> for image matching</li>
+                <li>Integrating <strong>SuperPoint feature extraction</strong> for robust keypoint detection</li>
+                <li>Deploying <strong>SuperGlue</strong> for accurate feature matching between reference and query images</li>
+                <li>Building the end-to-end pipeline: from image acquisition to position estimation</li>
+                <li>Optimizing the system for real-time performance on embedded hardware</li>
+            </ul>
+
+            <h2>Technical Approach</h2>
+            <p>
+                The system operates in three main stages:
+            </p>
+            <p>
+                <strong>1. Feature Extraction:</strong> Using SuperPoint, a self-supervised deep learning 
+                model, I extracted robust keypoints and descriptors from both aerial reference images 
+                (satellite/orthophoto maps) and real-time drone camera feeds.
+            </p>
+            <p>
+                <strong>2. Feature Matching:</strong> SuperGlue, a graph neural network-based matcher, 
+                establishes correspondences between features in the query image and the reference database. 
+                This handles challenging conditions like viewpoint changes and lighting variations.
+            </p>
+            <p>
+                <strong>3. Position Estimation:</strong> A Siamese ResNet compares image embeddings to 
+                retrieve the most similar reference images, then geometric transformation algorithms 
+                (homography estimation, PnP) compute the precise 3D position and orientation.
+            </p>
+
+            <h2>Measurable Results</h2>
+            <p>
+                The system achieved significant performance metrics under varying conditions:
+            </p>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li><strong>15-30m accuracy</strong> in optimal conditions (nadir view, good lighting)</li>
+                <li><strong>160m accuracy</strong> maintained even at extreme camera angles (±45°)</li>
+                <li><strong>Real-time performance:</strong> Feature extraction and matching in <200ms on GPU</li>
+                <li><strong>Robustness:</strong> Successful localization across different altitudes (50-300m)</li>
+                <li><strong>Scale invariance:</strong> Accurate matching despite 2-10x scale differences</li>
+            </ul>
+
+            <h2>Technical Challenges</h2>
+            <p>
+                The primary challenge was handling the <strong>appearance gap</strong> between satellite 
+                imagery and real-time drone footage. Satellite images are typically nadir (top-down) views 
+                with consistent lighting, while drone cameras capture oblique angles with varying illumination.
+            </p>
+            <p>
+                I addressed this through:
+            </p>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li>Data augmentation during training (rotation, scale, perspective transforms)</li>
+                <li>Multi-scale feature pyramid for scale-invariant matching</li>
+                <li>RANSAC-based outlier rejection for robust homography estimation</li>
+                <li>Temporal filtering to smooth position estimates across video frames</li>
+            </ul>
+
+            <h2>Key Learnings</h2>
+            <p>
+                This project deepened my understanding of modern Computer Vision pipelines and the gap 
+                between research papers and production systems. I learned that <strong>feature matching 
+                is only as good as the reference database</strong>—investing time in curating high-quality, 
+                diverse reference imagery significantly improved accuracy.
+            </p>
+            <p>
+                Working under an NDA also taught me to balance technical transparency (for portfolio purposes) 
+                with confidentiality requirements. The importance of <strong>benchmarking against baselines</strong> 
+                (traditional SIFT/ORB vs. deep learning methods) was critical to justify the computational cost 
+                of neural approaches.
+            </p>
+
+            <h2>Future Improvements</h2>
+            <p>
+                Potential enhancements include:
+            </p>
+            <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 24px;">
+                <li>Integrating temporal information (optical flow, visual odometry) for smoother trajectories</li>
+                <li>Exploring lightweight models (MobileNet-based feature extractors) for edge deployment</li>
+                <li>Implementing loop closure detection for long-duration flights</li>
+                <li>Fusing visual localization with IMU data for hybrid odometry</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-version">v1.0.0</div>
+            <div class="footer-updated">Last updated <span id="last-updated"></span></div>
+            <div class="footer-contact">
+                <a href="mailto:vinith627@gmail.com">Let's build something together.</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="../assets/js/main.js"></script>
+
+</body>
+</html>

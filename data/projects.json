@@ -1,0 +1,95 @@
+{
+  "projects": [
+    {
+      "title": "Drone Geolocation System",
+      "category": "COMPUTER VISION",
+      "thumbnail": "assets/images/project-drone-geolocation.jpg",
+      "url": "projects/drone-geolocation.html",
+      "description": "GPS-free visual localization pipeline using deep learning for autonomous drone navigation.",
+      "role": "Computer Vision Engineer",
+      "team": ["Confidential project under NDA"],
+      "duration": "2025",
+      "tools": ["Python", "PyTorch", "OpenCV", "SuperPoint", "SuperGlue"],
+      "results": [
+        "15-30m accuracy in optimal conditions",
+        "160m accuracy maintained in extreme angles",
+        "Siamese ResNet-based visual matching",
+        "Real-time feature extraction and matching"
+      ]
+    },
+    {
+      "title": "Interactive Curling Game",
+      "category": "IMAGE PROCESSING",
+      "thumbnail": "assets/images/project-curling-game.jpg",
+      "url": "projects/curling-game.html",
+      "description": "Real-time interactive application using webcam and physical token detection for digital curling gameplay.",
+      "role": "Lead Developer",
+      "team": ["Solo project"],
+      "duration": "2025",
+      "tools": ["OpenCV", "Python", "Real-Time Processing"],
+      "results": [
+        "Real-time motion tracking (<30ms latency)",
+        "Accurate token position detection",
+        "Smooth gameplay experience",
+        "Developed using Agile methodology"
+      ]
+    },
+    {
+      "title": "Doom-Style Action Game",
+      "category": "GAME DEVELOPMENT",
+      "thumbnail": "assets/images/project-doom-game.jpg",
+      "url": "projects/doom-game.html",
+      "description": "Core gameplay logic and procedural generation systems for a Doom-style action game with dynamic map creation.",
+      "role": "Gameplay Programmer",
+      "team": ["Development team"],
+      "duration": "2024-2025",
+      "tools": ["C++", "OpenGL", "Game Engine"],
+      "results": [
+        "Procedural map generation system",
+        "Real-time interaction mechanics",
+        "Dynamic enemy AI behavior",
+        "Optimized rendering pipeline"
+      ]
+    },
+    {
+      "title": "Air France eRHmob Project",
+      "category": "MOBILE DEVELOPMENT",
+      "thumbnail": "assets/images/project-airfrance.jpg",
+      "url": "projects/airfrance-erhmob.html",
+      "description": "Mobile application to make Air France intranet accessible to employees, developed using Agile methodology.",
+      "role": "Intern Developer",
+      "team": ["Air France IT Team"],
+      "duration": "July-Aug 2018",
+      "tools": ["Mobile Development", "Agile", "Corporate IT"],
+      "results": [
+        "Improved employee access to intranet",
+        "Hands-on Agile experience",
+        "Corporate IT environment exposure",
+        "Mobile-first design implementation"
+      ]
+    },
+    {
+      "title": "Hotel Data Automation",
+      "category": "DATA AUTOMATION",
+      "thumbnail": "assets/images/project-hotel-automation.jpg",
+      "url": "projects/hotel-automation.html",
+      "description": "Automated tools for processing and analyzing hotel operational data using VBA and Excel.",
+      "role": "Finance Assistant Intern",
+      "team": ["The Parker Hotel Finance Team"],
+      "duration": "May-July 2024",
+      "tools": ["Excel", "VBA", "Data Analysis"],
+      "results": [
+        "60% reduction in manual data entry",
+        "Automated expense tracking system",
+        "Improved budget planning accuracy",
+        "Streamlined benefits administration"
+      ]
+    },
+    {
+      "title": "Research Project",
+      "category": "COMPUTER VISION RESEARCH",
+      "placeholder": "DEVELOPING CONTENT...",
+      "description": "Advanced research project in Computer Vision and AI - details coming soon."
+    }
+  ]
+}

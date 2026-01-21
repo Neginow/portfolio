@@ -1,0 +1,208 @@
+{
+  "about": "I build Computer Vision and AI systems with the belief these are some of the most transformative tools we have. Currently expanding my expertise through a dual degree at UQAC in Québec, I focus on how deep learning pipelines solve real-world problems—from GPS-free drone geolocation to real-time interactive systems. My background combines hands-on engineering projects with research-oriented coursework, and I'm seeking a 6-month Computer Vision/AI internship starting July 2026.",
+  
+  "teams": [
+    {
+      "name": "Télécom Saint-Étienne",
+      "url": "https://www.telecom-st-etienne.fr"
+    },
+    {
+      "name": "UQAC",
+      "url": "https://www.uqac.ca"
+    },
+    {
+      "name": "Bureau des Sports",
+      "url": "#"
+    },
+    {
+      "name": "Air France",
+      "url": "https://www.airfrance.com"
+    }
+  ],
+
+  "links": [
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/vinith-naresh"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/neginow"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:vinith627@gmail.com"
+    },
+    {
+      "name": "Resume",
+      "url": "#"
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "Université du Québec à Chicoutimi (UQAC)",
+      "degree": "Dual Degree Program",
+      "location": "Chicoutimi, Canada",
+      "period": "Aug 2025 - Jun 2026",
+      "description": "Professional program in advanced AI design and evaluation, emphasizing research, problem-solving, teamwork, and core courses like ML, DL, and CV, ending with an internship or research project."
+    },
+    {
+      "institution": "Télécom Saint-Étienne",
+      "degree": "Engineering Degree in Computer Science",
+      "location": "France",
+      "period": "2023 - 2026",
+      "description": "Specialization in Vision and Artificial Intelligence."
+    },
+    {
+      "institution": "IAE Saint-Étienne",
+      "degree": "DU Innov'It",
+      "location": "France",
+      "period": "2025",
+      "description": "A selective university diploma focused on innovative entrepreneurship in the IT sector."
+    },
+    {
+      "institution": "Lycée Jean Baptiste-Say",
+      "degree": "CPGE PCSI/PSI",
+      "location": "Paris, France",
+      "period": "2021 - 2023",
+      "description": "Preparatory classes for French national engineering schools entrance exams."
+    },
+    {
+      "institution": "Lycée Saint-Thomas d'Aquin",
+      "degree": "Baccalauréat (Scientific Track)",
+      "location": "Paris, France",
+      "period": "2020",
+      "description": "Obtained with Highest Honors."
+    }
+  ],
+  
+  "experiences": [
+    {
+      "role": "Treasurer",
+      "company": "Bureau des Sports",
+      "location": "Saint-Étienne, France",
+      "period": "June 2024 - June 2025",
+      "description": "Coordinated funding and logistics for several student-led events, including sports tournaments and a ski trip (WESK).",
+      "highlights": [
+        "Oversaw budget planning, expense tracking, and reimbursement processes",
+        "Managed funding for multiple sports events and student activities"
+      ]
+    },
+    {
+      "role": "Finance Assistant Intern",
+      "company": "The Parker Hotel",
+      "location": "Vancouver, Canada",
+      "period": "May 2024 - July 2024",
+      "description": "Operational internship under the supervision of the Chief Financial Officer at The Parker Hotel.",
+      "highlights": [
+        "Built automated tools using VBA in Excel to process and analyze hotel operational data",
+        "Managed employee benefits by administering extended healthcare coverage programs"
+      ]
+    },
+    {
+      "role": "Intern Developer",
+      "company": "Air France",
+      "location": "Tremblay-En-France, France",
+      "period": "July 2018 - Aug 2018",
+      "description": "Worked on the eRHmob project, aiming to make the Air France intranet accessible via a mobile application for employees.",
+      "highlights": [
+        "Gained hands-on experience with the Agile project management methodology in a corporate IT environment"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Drone Geolocation System",
+      "category": "COMPUTER VISION",
+      "thumbnail": "assets/images/project-drone-geolocation.jpg",
+      "url": "projects/drone-geolocation.html",
+      "description": "GPS-free visual localization pipeline using deep learning for autonomous drone navigation.",
+      "role": "Computer Vision Engineer",
+      "team": ["Confidential project under NDA"],
+      "duration": "2025",
+      "tools": ["Python", "PyTorch", "OpenCV", "SuperPoint", "SuperGlue"],
+      "results": [
+        "15-30m accuracy in optimal conditions",
+        "160m accuracy maintained in extreme angles",
+        "Siamese ResNet-based visual matching",
+        "Real-time feature extraction and matching"
+      ]
+    },
+    {
+      "title": "Interactive Curling Game",
+      "category": "IMAGE PROCESSING",
+      "thumbnail": "assets/images/project-curling-game.jpg",
+      "url": "projects/curling-game.html",
+      "description": "Real-time interactive application using webcam and physical token detection for digital curling gameplay.",
+      "role": "Lead Developer",
+      "team": ["Solo project"],
+      "duration": "2025",
+      "tools": ["OpenCV", "Python", "Real-Time Processing"],
+      "results": [
+        "Real-time motion tracking (<30ms latency)",
+        "Accurate token position detection",
+        "Smooth gameplay experience",
+        "Developed using Agile methodology"
+      ]
+    },
+    {
+      "title": "Doom-Style Action Game",
+      "category": "GAME DEVELOPMENT",
+      "thumbnail": "assets/images/project-doom-game.jpg",
+      "url": "projects/doom-game.html",
+      "description": "Core gameplay logic and procedural generation systems for a Doom-style action game with dynamic map creation.",
+      "role": "Gameplay Programmer",
+      "team": ["Development team"],
+      "duration": "2024-2025",
+      "tools": ["C++", "OpenGL", "Game Engine"],
+      "results": [
+        "Procedural map generation system",
+        "Real-time interaction mechanics",
+        "Dynamic enemy AI behavior",
+        "Optimized rendering pipeline"
+      ]
+    },
+    {
+      "title": "Air France eRHmob Project",
+      "category": "MOBILE DEVELOPMENT",
+      "thumbnail": "assets/images/project-airfrance.jpg",
+      "url": "projects/airfrance-erhmob.html",
+      "description": "Mobile application to make Air France intranet accessible to employees, developed using Agile methodology.",
+      "role": "Intern Developer",
+      "team": ["Air France IT Team"],
+      "duration": "July-Aug 2018",
+      "tools": ["Mobile Development", "Agile", "Corporate IT"],
+      "results": [
+        "Improved employee access to intranet",
+        "Hands-on Agile experience",
+        "Corporate IT environment exposure",
+        "Mobile-first design implementation"
+      ]
+    },
+    {
+      "title": "Hotel Data Automation",
+      "category": "DATA AUTOMATION",
+      "thumbnail": "assets/images/project-hotel-automation.jpg",
+      "url": "projects/hotel-automation.html",
+      "description": "Automated tools for processing and analyzing hotel operational data using VBA and Excel.",
+      "role": "Finance Assistant Intern",
+      "team": ["The Parker Hotel Finance Team"],
+      "duration": "May-July 2024",
+      "tools": ["Excel", "VBA", "Data Analysis"],
+      "results": [
+        "60% reduction in manual data entry",
+        "Automated expense tracking system",
+        "Improved budget planning accuracy",
+        "Streamlined benefits administration"
+      ]
+    },
+    {
+      "title": "Research Project",
+      "category": "COMPUTER VISION RESEARCH",
+      "placeholder": "DEVELOPING CONTENT...",
+      "description": "Advanced research project in Computer Vision and AI - details coming soon."
+    }
+  ]
+}

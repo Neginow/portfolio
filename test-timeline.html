@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Timeline</title>
+    <style>
+        body {
+            background: #0b0c0f;
+            color: #fff;
+            font-family: system-ui;
+            padding: 40px;
+        }
+        .test-section {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #12141a;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.06);
+        }
+        h2 {
+            color: rgba(255,255,255,0.6);
+            font-size: 11px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .item {
+            border-left: 1px solid rgba(255,255,255,0.06);
+            padding-left: 20px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .item::before {
+            content: "";
+            position: absolute;
+            left: -4px;
+            top: 6px;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.45);
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 4px;
+        }
+        .title {
+            font-weight: 500;
+        }
+        .period {
+            color: rgba(255,255,255,0.45);
+            font-size: 13px;
+            font-style: italic;
+        }
+        .institution {
+            color: rgba(255,255,255,0.65);
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+        .description {
+            color: rgba(255,255,255,0.65);
+            font-size: 14px;
+            line-height: 1.6;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-section">
+        <h2>Education Preview</h2>
+        
+        <div class="item">
+            <div class="header">
+                <div class="title">Dual Degree Program</div>
+                <div class="period">Aug 2025 - Jun 2026</div>
+            </div>
+            <div class="institution">Université du Québec à Chicoutimi (UQAC), Chicoutimi, Canada</div>
+            <div class="description">Professional program in advanced AI design and evaluation, emphasizing research, problem-solving, teamwork, and core courses like ML, DL, and CV.</div>
+        </div>
+
+        <div class="item">
+            <div class="header">
+                <div class="title">Engineering Degree in Computer Science</div>
+                <div class="period">2023 - 2026</div>
+            </div>
+            <div class="institution">Télécom Saint-Étienne, France</div>
+            <div class="description">Specialization in Vision and Artificial Intelligence.</div>
+        </div>
+    </div>
+
+    <div class="test-section" style="margin-top: 40px;">
+        <h2>Experience Preview</h2>
+        
+        <div class="item">
+            <div class="header">
+                <div class="title">Treasurer</div>
+                <div class="period">June 2024 - June 2025</div>
+            </div>
+            <div class="institution">Bureau des Sports, Saint-Étienne, France</div>
+            <div class="description">Coordinated funding and logistics for several student-led events, including sports tournaments and a ski trip (WESK).</div>
+        </div>
+    </div>
+</body>
+</html>
